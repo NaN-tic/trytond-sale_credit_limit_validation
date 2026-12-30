@@ -5,3 +5,15 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 msgctxt "model:ir.message,text:msg_configuration_not_found"
 msgid "Missing configuration Credit Limit Amount"
 msgstr "Falta la configuració de l'import límit de crèdit"
+
+msgctxt "field:sale.configuration,credit_limit_amount:"
+msgid "Credit Limit Amount"
+msgstr "Import del límit de crèdit"
+
+msgctxt "field:sale.configuration.credit_limit_amount,credit_limit_amount:"
+msgid "Credit Limit Amount"
+msgstr "Import del límit de crèdit"
+
+msgctxt "field:sale.sale,sale_credit_limit_amount:"
+msgid "Credit Limit Amount"
+msgstr "Import del límit de crèdit"
